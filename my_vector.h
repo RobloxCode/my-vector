@@ -35,8 +35,8 @@
  *     - Requires C99 or later.
  */
 
-#ifndef VEC_H
-#define VEC_H
+#ifndef MY_VEC_H
+#define MY_VEC_H
 
 #include <stdbool.h>
 #include <stddef.h>
